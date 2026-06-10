@@ -384,7 +384,7 @@ export default function Home() {
             <div className="mt-2 flex flex-col gap-3 xl:flex-row xl:items-end xl:justify-between">
               <div>
                 <h2 className="text-2xl font-semibold sm:text-3xl">
-                  Control profesional de costos
+                  Control Profesional de Costos
                 </h2>
                 <p className="mt-2 max-w-3xl text-sm leading-6 text-[#4f4346]">
                   Pensado para que el comerciante cargue datos simples y el
